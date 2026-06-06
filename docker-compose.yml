@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17
+    restart: on-failure
+    container_name: ${POSTGRES_CONTAINER}
+    env_file:
+      - .env
+    ports:
+      - "${HOST_PORT}:5432"
+    volumes:
+      - ./:/db-config/
+      - postgres-data:/var/lib/postgresql/data
+      - ./data:/docker-entrypoint-initdb.d/
+
+volumes:
+  postgres-data:

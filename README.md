@@ -46,20 +46,9 @@ git clone https://github.com/Ekediee/postgres-contosoretaildw-db.git
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop)  
 
+2. Start PostgreSQL & load the dataset:
 
 ```bash
-cp example.env .env
-```
-
-> The `.env` file stores credentials used by PostgreSQL and PGAdmin
-
-3. Start PostgreSQL & PGAdmin in containers:
-
-```bash
-# Mac users:
-make up
-
-# Windows (or general):
 docker compose up -d
 ```
 ---

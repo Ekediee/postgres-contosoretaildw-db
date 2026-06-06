@@ -29,11 +29,13 @@ _Graphical tools for exploring and querying your data._
 
 Clone the course files onto your machine:
 
-```bash
-git clone git@github.com:DataExpert-io/data-engineer-handbook.git
-cd data-engineer-handbook/intermediate-bootcamp/materials/1-dimensional-data-modeling
-```
+1. Clone the repo:
 
+```bash
+git clone https://github.com/Ekediee/postgres-contosoretaildw-db.git
+```
+2. Download the contoso database file: [Contoso Dataset](https://drive.google.com/file/d/1DNfQ2h_HtgzdTPeWacyvtU448MenIe8R/view?usp=sharing)
+3. Copy the downloaded file into the `/data` folder in this repo
 > 🔐 Need SSH set up first? Use [GitHub’s SSH guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 ---
@@ -43,7 +45,7 @@ cd data-engineer-handbook/intermediate-bootcamp/materials/1-dimensional-data-mod
 #### 🐳 Option A: Docker (Simplest & Preferred)
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop)  
-2. Copy the env template:
+
 
 ```bash
 cp example.env .env
